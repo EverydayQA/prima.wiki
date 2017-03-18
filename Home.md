@@ -11,6 +11,8 @@ use ck_assert_msg example
 https://github.com/irungentoo/toxcore/blob/master/auto_tests/network_test.c
 
 Enable fedora-source on fedora 25
+
+
     sudo dnf config-manager --set-enabled fedora-source
     sudo dnf config-manager fedora-source --dump|grep enabled
     enabled = True
