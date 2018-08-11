@@ -33,3 +33,6 @@ Vim and run
 ### perl vimrc and plugins
 
 ### python vimrc and plugins
+syntax for python -- pylint
+
+    let b:ale_linters = ['pyflakes', 'flake8', 'pylint']
